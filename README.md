@@ -548,5 +548,6 @@ Showtime ||--o{ Seat_Hold
 
 @enduml
 
-![img.png](img.png)#   H N - K 2 4 - C N T T 4 _ H o a n g T h a i M i n h _ A I _ 0 0 3  
+![img.png](docs/img.png)#   H N - K 2 4 - C N T T 4 _ H o a n g T h a i M i n h _ A I _ 0 0 3 
+ 
  
